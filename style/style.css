@@ -1,0 +1,147 @@
+html,body{
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    
+}
+
+#header{
+    
+   height: 300px;
+    background:  url('../zdjecia/tlo3.gif' ) no-repeat ;
+    background-size: 100% 300px;
+    
+     background-position: top;
+    background-attachment: fixed;
+   position: relative;
+   
+}
+
+#menu{
+    background-color: rgb(0, 5, 0);
+    display: flex;
+
+    
+    width: 100%;
+    padding: 0;
+    bottom: 0;
+    font-size: 30px;
+    left: 20%;
+    right: 0;
+}
+a{
+    color:blanchedalmond;
+    text-decoration: none;
+}
+
+.menu1{
+    position: relative;
+    margin: 10px;
+    margin-left: 50%;
+    margin-right: 0;
+    text-align: center;
+    font-weight: bolder;
+    box-shadow: rgba(0, 0, 0, 0.596);
+    padding: 20px;
+    width: 30vh;
+    
+    
+    
+}
+.menu2{
+    
+    position: relative;
+    text-align: center;
+    font-weight: bolder;
+    box-shadow: rgba(0, 0, 0, 0.596);
+    padding: 20px;
+    width: 30vh;
+    margin: 10px;
+    margin-left: 70%;
+   
+}
+.menu2:hover{
+    background-color: rgba(0, 2, 2,0.9) ;
+    font-size: xx-large;
+}
+.menu1:hover{
+    background-color: rgba(0, 2, 2,0.9) ;
+    font-size: xx-large;
+}
+#tlo{
+    color:blanchedalmond;
+    height: 100%;
+    width: 100%;
+    background:  url('../zdjecia/maintlo.jpg' ) no-repeat ;
+    background-size: 100% ;   
+    background-position: center;
+    background-attachment: fixed;
+    display: block;
+ 
+}
+#tytul::first-letter{
+    
+        text-transform: capitalize;  
+      
+}
+#tytul{
+    padding: 10px;
+    width: 75%;
+    font-size: 30px;
+}
+#center{
+    margin-left: 20%;
+    margin-right: 20%;
+    background-color: rgba(164,155,119,0.2);
+    height: 100%;
+    
+    padding: 0;
+   position: relative;
+   
+}
+#gora{
+    display: flex;
+    width: 100%;
+    
+    padding: 0;
+}
+#nick{
+   padding: 10px;
+    width: 15%;
+    
+    float: right;
+    font-style: italic;
+}
+#data{
+    width: 20%;
+    text-align: right;
+    float: right;
+    padding: 10px;
+    font-style: italic;
+}
+#ikona{
+    width: 10%;
+    margin-right: 0;
+    padding-right: 0;
+}
+#srodek::first-letter{
+    
+        text-transform: capitalize;  
+      
+}
+#srodek{
+    padding: 20px;
+    font-size: 20px;
+}
+
+#post{
+    width: 100%;
+    padding: 0;
+}
+
+#footer{
+    width: 100%;
+    height: 10%;
+    text-align: center;
+}

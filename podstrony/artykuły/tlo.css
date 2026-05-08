@@ -1,0 +1,52 @@
+html,body{
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    margin-top: 0px;
+    
+}
+#tlo{
+    height: 100%;
+    width: 100%;
+    background:  url('../../zdjecia/arttlo.jpg' ) no-repeat ;
+    background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+
+    background-attachment: fixed;
+}
+#pozycja{
+    background-color: rgba(230, 197, 81, 0.534);
+    height: 50vh;
+    width: 100vh;
+    
+    position: absolute;
+    top: 30%;
+    margin-left: 20%;
+    margin-right: 20%;
+}
+form{
+    text-align: center;
+}
+h1{
+    text-align: center;
+}
+a{
+    position:absolute;
+    text-decoration: none;
+    color:darkgrey;
+    text-align: left;
+}
+input {
+    position: relative;
+    font-size: 30px;
+    background-color: rgba(245, 243, 126, 0.849);
+  }
+.click{
+      background-color: #d1b537ea;
+      font-weight: bold;
+  }
+.click:hover{
+    background-color: rgba(184, 174, 137, 0.4) ;
+}
